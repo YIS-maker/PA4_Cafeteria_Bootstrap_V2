@@ -1,0 +1,72 @@
+/* ESTILOS DE AROMA ANDINO */
+:root {
+  --fondo-crema: #f6f3ec; /*  color para el fondo de la pantalla para no caansar la vista pues */
+  --superficie-clara: #fbf9f5; /* se puede usar para tarjetas y dar cierto contraste para la pagina o recuadros*/
+  --verde-bosque: #243b2e; /* puedo usarlo para texto en general */
+  --verde-salvia: #7c9082; /* un toque light para cajas contenedoras*/
+  --acento-tostado: #c86d3b; /* btn importantes */
+  --texto-oscuro: #1f2421;
+  --borde-suave: #e2ddd2;
+}
+
+/* base general */
+body {
+  background-color: var(--fondo-crema);
+  color: var(--texto-oscuro);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Barra superior */
+.barra-navegacion {
+  background-color: rgba(251, 249, 245, 0.94);
+  border-bottom: 1px solid var(--borde-suave);
+  backdrop-filter: blur(6px);
+}
+
+.navbar-brand { color: var(--verde-bosque) !important; letter-spacing: 0.4px; }
+.nav-link { color: var(--texto-oscuro); font-weight: 500; }
+.nav-link:hover, .nav-link.active { color: var(--acento-tostado) !important; }
+
+/* Títulos y tarjetas */
+.titulo-principal { color: var(--verde-bosque); letter-spacing: 1px; }
+.borde-redondo { border-radius: 14px; }
+
+.tarjeta-cafeteria {
+  background-color: var(--superficie-clara);
+  border: 1px solid var(--borde-suave);
+  border-radius: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta-cafeteria:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(36, 59, 46, 0.08);
+}
+
+/* BLOQUES ESPECIALES */
+.bloque-combo-andino {
+  background: linear-gradient(135deg, var(--verde-bosque) 0%, #324f3e 100%);
+  color: #fbf9f5;
+  border-radius: 16px;
+}
+
+.franja-salvia {
+  background-color: var(--verde-salvia);
+  color: #fbf9f5;
+  border-radius: 16px;
+}
+
+/* botones */
+.btn-acento { background-color: var(--acento-tostado); border-color: var(--acento-tostado); color: #ffffff; }
+.btn-acento:hover { background-color: #b05b2d; border-color: #b05b2d; color: #ffffff; }
+.btn-bosque { background-color: var(--verde-bosque); border-color: var(--verde-bosque); color: #ffffff; }
+.btn-bosque:hover { background-color: #192a20; border-color: #192a20; color: #ffffff; }
+
+/* Equipo y footer */
+.foto-equipo { width: 112px; height: 112px; object-fit: cover; border: 3px solid var(--verde-salvia); }
+
+.pie-cafeteria {
+  background-color: var(--verde-bosque);
+  color: #f6f3ec;
+  border-top: 3px solid var(--acento-tostado);
+}
